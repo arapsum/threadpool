@@ -1,0 +1,14 @@
+[package]
+name = "threadpool"
+version = "0.1.0"
+edition = "2024"
+
+[[bin]]
+name = "threadpool"
+path = "src/bin/main.rs"
+
+[lib]
+name = "threadpool"
+path = "src/lib.rs"
+
+[dependencies]
